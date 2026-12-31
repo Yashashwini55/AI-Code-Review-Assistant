@@ -25,7 +25,7 @@ function Dashboard() {
   };
 
   useEffect(() => {
-    fetch("http://localhost:8080/api/reviews")
+    fetch(`${import.meta.env.VITE_API_URL}/api/reviews`)
       .then((response) => {
         if (!response.ok) {
           throw new Error("Unable to load reviews");
