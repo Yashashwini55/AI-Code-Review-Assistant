@@ -1,5 +1,4 @@
 
-
 package com.codereview.aicodereview.service;
 
 import java.io.IOException;
@@ -37,7 +36,8 @@ public class JavaCompilerService {
         JavaCompiler compiler = ToolProvider.getSystemJavaCompiler();
 
         if (compiler == null) {
-            return "Java compiler not available. Please check your JDK installation.";
+            return "Java compiler not available. "
+                    + "Please use a JDK image instead of a JRE image.";
         }
 
         DiagnosticCollector<JavaFileObject> diagnostics =
@@ -66,7 +66,10 @@ public class JavaCompilerService {
                         null,
                         fileManager,
                         diagnostics,
-                        List.of("-d", tempDirectory.toString()),
+                        List.of(
+                                "-d", tempDirectory.toString(),
+                                "--release", "21"
+                        ),
                         null,
                         files
                 ).call();
@@ -103,12 +106,15 @@ public class JavaCompilerService {
             return report.toString();
 
         } catch (IOException exception) {
+
             return "File handling error: " + exception.getMessage();
 
         } catch (RuntimeException exception) {
+
             return "Compilation error: " + exception.getMessage();
 
         } finally {
+
             if (tempDirectory != null) {
                 deleteTemporaryFiles(tempDirectory);
             }
@@ -144,3 +150,4 @@ public class JavaCompilerService {
         }
     }
 }
+
