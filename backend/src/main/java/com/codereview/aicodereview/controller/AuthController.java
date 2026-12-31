@@ -12,7 +12,11 @@ import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/api/auth")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+    "http://localhost:5173",
+    "https://ai-code-review-assistant-virid.vercel.app",
+    "https://ai-code-review-assistant-git-main-yashashwini55.vercel.app"
+})
 public class AuthController {
 
     private final AuthService authService;

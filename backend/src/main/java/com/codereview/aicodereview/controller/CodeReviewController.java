@@ -14,7 +14,11 @@ import com.codereview.aicodereview.service.CodeReviewService;
 
 @RestController
 @RequestMapping("/api/reviews")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+    "http://localhost:5173",
+    "https://ai-code-review-assistant-virid.vercel.app",
+    "https://ai-code-review-assistant-git-main-yashashwini55.vercel.app"
+})
 public class CodeReviewController {
 
     private final CodeReviewService codeReviewService;
