@@ -42,3 +42,4 @@ frontend/dist/
 
 # Backend logs
 backend/*.log
+src/main/resources/application-local.properties
