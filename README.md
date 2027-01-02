@@ -151,7 +151,7 @@ AI-Code-Review-Assistant/
 - **Backend:** https://ai-code-review-backend-eseo.onrender.com/
 - **Backend Health Check:** https://ai-code-review-backend-eseo.onrender.com/health
 - **GitHub Repository:** https://github.com/Yashashwini55/AI-Code-Review-Assistant
-- **Documentation:**https://docs.google.com/document/d/1Pn6u7zZeOSCL5wj-dH-y_sv6s1FwenEl/edit?usp=sharing&ouid=102877757031382362921&rtpof=true&sd=true
+- **Documentation:**[https://docs.google.com/document/d/1Pn6u7zZeOSCL5wj-dH-y_sv6s1FwenEl/edit?usp=sharing&ouid=102877757031382362921&rtpof=true&sd=true](https://docs.google.com/document/d/14_kvEOM1ZiFikw0tEwhVDZvUvQRjTX_w/edit?usp=sharing&ouid=102877757031382362921&rtpof=true&sd=true)
   
 
 ## 📸 Screenshots
